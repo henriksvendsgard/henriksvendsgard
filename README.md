@@ -50,11 +50,8 @@ Currently working at **Vokser**, where I help design and implement modern web so
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent)
+My proudest work is
+📺 www.filmlista.no
 
 ---
 
