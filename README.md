@@ -5,7 +5,7 @@ Currently working at **Vokser**, where I help design and implement modern web so
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 💻 Fullstack developer
 - ⚛️ Enjoy working with modern JavaScript/TypeScript ecosystems building fullstack apps
@@ -17,7 +17,7 @@ Currently working at **Vokser**, where I help design and implement modern web so
 
 ---
 
-## 🛠 Tech Stack
+## Stack
 
 **Frontend**
 - React, Next.js, TanStack, Svelte
@@ -48,17 +48,11 @@ Currently working at **Vokser**, where I help design and implement modern web so
 - Docker
 - ESLint, Prettier
 
----
-
 My proudest work is
 📺 www.filmlista.no
 
 ---
 
-## 📫 Get in Touch
+## Get in Touch
 
-- 💼 LinkedIn: https://linkedin.com/in/henrik-svendsg%C3%A5rd-375953210/
-
----
-
-⭐️ _Thanks for stopping by!_
+- LinkedIn: https://linkedin.com/in/henrik-svendsg%C3%A5rd-375953210/
